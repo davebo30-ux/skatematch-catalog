@@ -720,5 +720,15 @@
       "TRUCKS": "/2060-trucks-de-skate",
       "WHEELS": "/441-roues-de-skate"
     }
+  },
+  {
+    "id": "conceptboardshop",
+    "shop": "Concept Board Shop",
+    "kind": "shopify",
+    "baseUrl": "https://conceptboardshop.com",
+    "collections": {
+      "DECK": "planches",
+      "BEARINGS": "roulements"
+    }
   }
 ]
