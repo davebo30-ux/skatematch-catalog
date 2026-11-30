@@ -730,15 +730,5 @@
       "DECK": "planches",
       "BEARINGS": "roulements"
     }
-  },
-  {
-    "id": "slidebox",
-    "shop": "SB Skateshop (SlideBox)",
-    "kind": "prestashop",
-    "baseUrl": "https://sb-skateshop.com",
-    "categories": {
-      "DECK": "/20-plateaux",
-      "WHEELS": "/22-roues"
-    }
   }
 ]
