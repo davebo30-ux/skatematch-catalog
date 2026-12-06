@@ -730,5 +730,16 @@
       "DECK": "planches",
       "BEARINGS": "roulements"
     }
+  },
+  {
+    "id": "grindclubcore",
+    "shop": "Grind Club Core",
+    "kind": "shopify",
+    "baseUrl": "https://grindclubcore.fr",
+    "collections": {
+      "DECK": "planches",
+      "TRUCKS": "trucks",
+      "BEARINGS": "vis-roulements"
+    }
   }
 ]
