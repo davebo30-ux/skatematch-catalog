@@ -1,6 +1,7 @@
 [
   {
     "id": "bud",
+    "shoeCategories": [1158, 1166, 1412],
     "shop": "BUD Skateshop",
     "kind": "woocommerce",
     "baseUrl": "https://www.budskateshop.com",
@@ -20,18 +21,21 @@
   },
   {
     "id": "buzzz",
+    "shoeCollection": "chaussures",
     "shop": "Buzzz Skateshop",
     "kind": "shopify",
     "baseUrl": "https://buzzzskateshop.com"
   },
   {
     "id": "circle",
+    "shoeCollection": "baskets",
     "shop": "Circle Shop",
     "kind": "shopify",
     "baseUrl": "https://circleshop.fr"
   },
   {
     "id": "ollieday",
+    "shoeCollection": "chaussures",
     "shop": "Ollieday Skateshop",
     "kind": "shopify",
     "baseUrl": "https://www.olliedayskateshop.com"
@@ -57,6 +61,7 @@
   },
   {
     "id": "freedom",
+    "shoeCollection": "skate-shoes-all-products",
     "shop": "Freedom Skateshop",
     "kind": "shopify",
     "baseUrl": "https://freedomskateshop.fr",
@@ -81,6 +86,7 @@
   },
   {
     "id": "bamboo",
+    "shoeListing": "/19-chaussures",
     "shop": "Bamboo Skateshop",
     "kind": "prestashop",
     "baseUrl": "https://www.bamboo-skateshop.com",
@@ -118,6 +124,7 @@
   },
   {
     "id": "okla",
+    "shoeCategories": [4182],
     "shop": "OKLA Shop",
     "kind": "woocommerce",
     "baseUrl": "https://okla-shop.com",
@@ -160,6 +167,7 @@
   },
   {
     "id": "born2ride",
+    "shoeCollection": "chaussures-1",
     "shop": "Born2ride",
     "kind": "shopify",
     "baseUrl": "https://born2ride.fr",
@@ -203,6 +211,8 @@
   },
   {
     "id": "nozbone",
+    "shoeListing": "/skate-shoes.html",
+    "shoeNativeSize": "US",
     "shop": "Nozbone Skateshop",
     "kind": "html",
     "baseUrl": "https://www.nozbone.eu",
@@ -215,6 +225,7 @@
   },
   {
     "id": "snowbeach",
+    "shoeListing": "/chaussures.html",
     "shop": "Snowbeach",
     "kind": "html",
     "baseUrl": "https://www.snowbeach.com",
@@ -228,6 +239,7 @@
   },
   {
     "id": "milk",
+    "shoeCollection": ["chaussures-de-skate-homme", "chaussures-de-skate-femme"],
     "shop": "Milk Skate Store",
     "kind": "shopify",
     "baseUrl": "https://www.milk-store.com",
@@ -247,6 +259,7 @@
   },
   {
     "id": "banks",
+    "shoeCollection": "chaussures",
     "shop": "Bank's Skateshop",
     "kind": "shopify",
     "baseUrl": "https://banks-skateshop.com",
@@ -259,6 +272,7 @@
   },
   {
     "id": "zeropolis",
+    "shoeCollection": "chaussures",
     "shop": "Zeropolis Skateshop",
     "kind": "shopify",
     "baseUrl": "https://www.zeropolis-skateshop.com",
@@ -284,6 +298,7 @@
   },
   {
     "id": "brothercrew",
+    "shoeCollection": "footwear",
     "shop": "Brother Crew Skateshop",
     "kind": "shopify",
     "baseUrl": "https://brothercrew.fr",
@@ -326,6 +341,7 @@
   },
   {
     "id": "kids",
+    "shoeCategories": [165],
     "shop": "Kid's Skateshop",
     "kind": "woocommerce",
     "baseUrl": "https://www.kidskateshop.com",
@@ -348,6 +364,7 @@
   },
   {
     "id": "vega",
+    "shoeCategories": [53],
     "shop": "Vega Skateshop",
     "kind": "woocommerce",
     "baseUrl": "https://vegaskateshop.fr",
@@ -428,6 +445,7 @@
   },
   {
     "id": "hutchis",
+    "shoeCategories": [46],
     "shop": "Hutchi’s Skate Shop",
     "kind": "woocommerce",
     "baseUrl": "https://skate-shop-vichy.fr",
@@ -448,6 +466,7 @@
   },
   {
     "id": "empr",
+    "shoeCollection": ["chaussures-nike-sb", "chaussures-new-balance-numeric", "last-resort-ab-chaussures", "adidas-chaussures", "chaussures-vans"],
     "shop": "EMPR",
     "kind": "shopify",
     "baseUrl": "https://empr.store",
@@ -466,6 +485,7 @@
   },
   {
     "id": "movement",
+    "shoeCollection": "chaussures",
     "shop": "Movement Shop",
     "kind": "shopify",
     "baseUrl": "https://movement-shop.fr",
@@ -518,6 +538,7 @@
   },
   {
     "id": "chattanooga",
+    "shoeCategories": [75],
     "shop": "Chattanooga Paris",
     "kind": "woocommerce",
     "baseUrl": "https://www.chattanooga.fr",
@@ -564,6 +585,7 @@
   },
   {
     "id": "woodstreet",
+    "shoeCollection": "chaussures",
     "shop": "Wood Street",
     "kind": "shopify",
     "baseUrl": "https://woodstreet.fr",
@@ -592,6 +614,7 @@
   },
   {
     "id": "ultimate-street",
+    "shoeCollection": "sneakers-chaussures",
     "shop": "Ultimate Street Store",
     "kind": "shopify",
     "baseUrl": "https://ultimate-streetstore.fr",
@@ -654,6 +677,7 @@
   },
   {
     "id": "douvitch",
+    "shoeCategories": [107],
     "shop": "Douvitch's Skateshop",
     "kind": "woocommerce",
     "baseUrl": "https://skateshop-arras.fr",
@@ -672,6 +696,7 @@
   },
   {
     "id": "tyride",
+    "shoeCategories": [872],
     "shop": "Ty’Ride",
     "kind": "woocommerce",
     "baseUrl": "https://ty-ride.shop",
@@ -701,6 +726,7 @@
   },
   {
     "id": "saintbrook",
+    "shoeCollection": "chaussures",
     "shop": "Saint-Brook",
     "kind": "shopify",
     "baseUrl": "https://saintbrook.fr"
@@ -728,6 +754,7 @@
   },
   {
     "id": "conceptboardshop",
+    "shoeCollection": ["chaussures-homme", "chaussures-femme", "chaussures-enfant"],
     "shop": "Concept Board Shop",
     "kind": "shopify",
     "baseUrl": "https://conceptboardshop.com",
@@ -738,6 +765,7 @@
   },
   {
     "id": "grindclubcore",
+    "shoeCollection": ["chaussures-hommes", "chaussures-femmes", "chaussures-kids"],
     "shop": "Grind Club Core",
     "kind": "shopify",
     "baseUrl": "https://grindclubcore.fr",

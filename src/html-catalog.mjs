@@ -232,6 +232,8 @@ function nextPage(root, baseUrl) {
 export function extractCatalogPage(html, baseUrl) {
   const root = parseDocument(html)
   const cards = visit(root, node => (
+    node.tag === "form" && hasClass(node, "product_addtocart_form")
+  ) || (
     node.tag === "li"
       && (hasClass(node, "product-item", "ajax_block_product", "item", "product") || node.attrs.itemtype?.includes("schema.org/Product"))
   ) || (
