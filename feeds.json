@@ -13,6 +13,7 @@
   },
   {
     "id": "wallstreet",
+    "shoeCollection": "chaussures",
     "shop": "WallStreet Skateshop",
     "kind": "shopify",
     "baseUrl": "https://wallstreetskateshop.fr"
@@ -92,6 +93,7 @@
   },
   {
     "id": "numero4",
+    "shoeCollection": "chaussures",
     "shop": "Numéro 4 Skateshop",
     "kind": "shopify",
     "baseUrl": "https://numero4skateshop.com",
@@ -269,6 +271,7 @@
   },
   {
     "id": "streetart",
+    "shoeCollection": "chaussure-de-skate",
     "shop": "Streetart Skateshop",
     "kind": "shopify",
     "baseUrl": "https://www.streetart.fr",
@@ -292,6 +295,7 @@
   },
   {
     "id": "slide",
+    "shoeCollection": "chaussures-de-skate",
     "shop": "Slide Skateshop",
     "kind": "shopify",
     "baseUrl": "https://slideskateshop.fr",
@@ -402,6 +406,7 @@
   },
   {
     "id": "hawaiisurf",
+    "shoeCollection": "chaussures-de-skate",
     "shop": "HawaiiSurf",
     "kind": "shopify",
     "baseUrl": "https://www.hawaiisurf.com",

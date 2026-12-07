@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "sync": "node src/sync-feeds.mjs",
+    "sync": "node src/sync-feeds.mjs && node src/sync-skateshoes.mjs",
     "test": "node --test"
   },
   "engines": {
