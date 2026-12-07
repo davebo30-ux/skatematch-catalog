@@ -8,6 +8,7 @@ import {
   normalizeShopifyProduct,
   normalizeWooProduct
 } from "./normalizer.mjs"
+import { fetchJson, headers } from "./fetch-json.mjs"
 import { extractCatalogPage } from "./html-catalog.mjs"
 
 const sourceDirectory = dirname(fileURLToPath(import.meta.url))
@@ -15,37 +16,13 @@ const backendDirectory = resolve(sourceDirectory, "..")
 const feeds = JSON.parse(await readFile(resolve(backendDirectory, "feeds.json"), "utf8"))
 const outputPath = resolve(backendDirectory, "data/catalog.json")
 const statusPath = resolve(backendDirectory, "data/status.json")
-const headers = { "User-Agent": "SkateMatch-MVP/0.1 (catalog synchronization)" }
+
 
 let previousCatalog = null
 try {
   previousCatalog = JSON.parse(await readFile(outputPath, "utf8"))
 } catch (error) {
   if (error.code !== "ENOENT") throw error
-}
-
-async function fetchJson(url, attempt = 1, extraHeaders = {}) {
-  try {
-    const response = await fetch(url, {
-      headers: { ...headers, ...extraHeaders },
-      signal: AbortSignal.timeout(45_000)
-    })
-    if (response.ok) return response.json()
-    if (attempt < 3 && (response.status === 429 || response.status >= 500)) {
-      await new Promise(resolveDelay => setTimeout(resolveDelay, attempt * 1_500))
-      return fetchJson(url, attempt + 1, extraHeaders)
-    }
-    throw new Error(`${response.status} ${response.statusText} · ${url}`)
-  } catch (error) {
-    const retryable = error.name === "AbortError"
-      || error.name === "TimeoutError"
-      || /aborted|fetch failed|network|timeout/i.test(error.message)
-    if (attempt < 3 && retryable) {
-      await new Promise(resolveDelay => setTimeout(resolveDelay, attempt * 1_500))
-      return fetchJson(url, attempt + 1, extraHeaders)
-    }
-    throw error
-  }
 }
 
 async function fetchText(url, attempt = 1) {

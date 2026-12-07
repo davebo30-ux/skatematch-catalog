@@ -35,16 +35,16 @@ jobs:
         run: node --test
 
       - name: Actualiser les flux independants
-        run: node src/sync-feeds.mjs
+        run: npm run sync
 
       - name: Publier le catalogue actualise
         run: |
-          if git diff --quiet -- data/catalog.json data/status.json; then
+          if git diff --quiet -- data/catalog.json data/status.json data/skateshoes.json.gz; then
             echo "Le catalogue est deja a jour."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/catalog.json data/status.json
+          git add data/catalog.json data/status.json data/skateshoes.json.gz
           git commit -m "data: actualiser le catalogue"
           git push
