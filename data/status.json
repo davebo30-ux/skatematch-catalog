@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:38:00.630Z",
+  "generatedAt": "2026-12-15T12:43:05.772Z",
   "totalOffers": 13358,
   "counts": {
     "DECK": 7405,
@@ -90,16 +90,15 @@
       "shop": "City Skateshop",
       "status": "stale",
       "imported": 2262,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "The operation was aborted due to timeout"
     },
     {
       "id": "okla",
       "shop": "OKLA Shop",
-      "status": "stale",
-      "imported": 225,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
-      "message": "fetch failed"
+      "status": "ok",
+      "scanned": 247,
+      "imported": 225
     },
     {
       "id": "official",
@@ -113,7 +112,7 @@
       "shop": "Jack'n Roll",
       "status": "stale",
       "imported": 17,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "fetch failed"
     },
     {
@@ -121,7 +120,7 @@
       "shop": "Balargue Skateshop",
       "status": "stale",
       "imported": 3,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "fetch failed"
     },
     {
@@ -157,7 +156,7 @@
       "shop": "Shifty Board Shop",
       "status": "stale",
       "imported": 37,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "Aucun produit disponible dans le flux"
     },
     {
@@ -179,7 +178,7 @@
       "shop": "Roller'n Co",
       "status": "stale",
       "imported": 118,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "429 Too Many Requests · https://www.rollernco.com/159-skateboards-decks?ajax=1&page=1&resultsPerPage=100"
     },
     {
@@ -257,7 +256,7 @@
       "shop": "A La Bonne Planchette",
       "status": "stale",
       "imported": 71,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "503 Service Unavailable · https://alabonneplanchette.fr/10000028-planches"
     },
     {
@@ -265,7 +264,7 @@
       "shop": "Independent Skateshop",
       "status": "stale",
       "imported": 5,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "403 Forbidden · https://www.independent-skateshop.com/fr/roulements-skate/?q=Marque-Bronson&ajax=1&page=1&resultsPerPage=100"
     },
     {
@@ -308,7 +307,7 @@
       "shop": "Breizh Rider",
       "status": "stale",
       "imported": 32,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "403 Forbidden · https://www.breizh-rider.fr/fr/70-roues-de-skate"
     },
     {
@@ -337,7 +336,7 @@
       "shop": "Relax Skate",
       "status": "stale",
       "imported": 20,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "Aucun produit disponible dans le flux"
     },
     {
@@ -345,7 +344,7 @@
       "shop": "Slider Corner",
       "status": "stale",
       "imported": 2,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "403 Forbidden · https://slidercorner.com/73-roulements?ajax=1&page=1&resultsPerPage=100"
     },
     {
@@ -360,7 +359,7 @@
       "shop": "Neway Nantes",
       "status": "stale",
       "imported": 23,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "403 Forbidden · https://www.neway-nantes.fr/plateaux-81?ajax=1&page=1&resultsPerPage=100"
     },
     {
@@ -417,7 +416,7 @@
       "shop": "Krakatoa",
       "status": "stale",
       "imported": 1,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "Aucun produit disponible dans le flux"
     },
     {
@@ -453,7 +452,7 @@
       "shop": "IndependentStreet",
       "status": "stale",
       "imported": 12,
-      "retainedFrom": "2026-12-14T22:00:26.006Z",
+      "retainedFrom": "2026-12-15T12:38:00.630Z",
       "message": "404 Not Found · https://independentstreet.fr/17-planches-de-skateboard"
     },
     {
@@ -540,12 +539,6 @@
       "shop": "Snowbeach",
       "status": "error",
       "message": "403 Forbidden · https://www.snowbeach.com/snowbeach/skateboards/planches.html"
-    },
-    {
-      "id": "play",
-      "shop": "PLAY Skateshop",
-      "status": "error",
-      "message": "403 Forbidden · https://www.playskateshop.com/fr/62-planches-de-skate?ajax=1&page=1&resultsPerPage=100"
     }
   ]
 }
