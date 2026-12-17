@@ -809,5 +809,16 @@
       "TRUCKS": "trucks",
       "BEARINGS": "vis-roulements"
     }
+  },
+  {
+    "id": "riot",
+    "shop": "Riot Skateshop",
+    "kind": "prestashop",
+    "baseUrl": "https://riotskateshop.fr",
+    "categories": {
+      "DECK": "/14-plateaux",
+      "WHEELS": "/66-roues",
+      "BEARINGS": "/68-roulements"
+    }
   }
 ]
