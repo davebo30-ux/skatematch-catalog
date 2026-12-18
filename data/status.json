@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-18T10:58:51.857Z",
-  "totalOffers": 13442,
+  "generatedAt": "2026-12-18T20:58:26.084Z",
+  "totalOffers": 13462,
   "counts": {
-    "DECK": 7444,
-    "TRUCKS": 1949,
-    "WHEELS": 3553,
-    "BEARINGS": 496
+    "DECK": 7469,
+    "TRUCKS": 1946,
+    "WHEELS": 3549,
+    "BEARINGS": 498
   },
   "sources": [
     {
       "id": "bud",
       "shop": "BUD Skateshop",
       "status": "ok",
-      "scanned": 1521,
-      "imported": 1508
+      "scanned": 1529,
+      "imported": 1516
     },
     {
       "id": "wallstreet",
       "shop": "WallStreet Skateshop",
       "status": "ok",
       "scanned": 249,
-      "imported": 68
+      "imported": 69
     },
     {
       "id": "buzzz",
       "shop": "Buzzz Skateshop",
       "status": "ok",
-      "scanned": 2230,
-      "imported": 653
+      "scanned": 2235,
+      "imported": 651
     },
     {
       "id": "circle",
       "shop": "Circle Shop",
       "status": "ok",
-      "scanned": 697,
+      "scanned": 693,
       "imported": 41
     },
     {
@@ -61,8 +61,8 @@
       "id": "freedom",
       "shop": "Freedom Skateshop",
       "status": "ok",
-      "scanned": 531,
-      "imported": 529
+      "scanned": 540,
+      "imported": 538
     },
     {
       "id": "bass",
@@ -75,22 +75,22 @@
       "id": "bamboo",
       "shop": "Bamboo Skateshop",
       "status": "ok",
-      "scanned": 141,
+      "scanned": 140,
       "imported": 138
     },
     {
       "id": "numero4",
       "shop": "Numéro 4 Skateshop",
       "status": "ok",
-      "scanned": 2876,
-      "imported": 2989
+      "scanned": 2875,
+      "imported": 2988
     },
     {
       "id": "city",
       "shop": "City Skateshop",
       "status": "stale",
       "imported": 2262,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "The operation was aborted due to timeout"
     },
     {
@@ -98,7 +98,7 @@
       "shop": "OKLA Shop",
       "status": "stale",
       "imported": 218,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "fetch failed"
     },
     {
@@ -106,14 +106,14 @@
       "shop": "Official Skateshop",
       "status": "ok",
       "scanned": 109,
-      "imported": 82
+      "imported": 81
     },
     {
       "id": "jacknroll",
       "shop": "Jack'n Roll",
       "status": "stale",
       "imported": 17,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "fetch failed"
     },
     {
@@ -121,7 +121,7 @@
       "shop": "Balargue Skateshop",
       "status": "stale",
       "imported": 3,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "fetch failed"
     },
     {
@@ -157,7 +157,7 @@
       "shop": "Shifty Board Shop",
       "status": "stale",
       "imported": 37,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "Aucun produit disponible dans le flux"
     },
     {
@@ -179,15 +179,15 @@
       "shop": "Roller'n Co",
       "status": "stale",
       "imported": 118,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "429 Too Many Requests · https://www.rollernco.com/159-skateboards-decks?ajax=1&page=1&resultsPerPage=100"
     },
     {
       "id": "banks",
       "shop": "Bank's Skateshop",
       "status": "ok",
-      "scanned": 111,
-      "imported": 108
+      "scanned": 109,
+      "imported": 106
     },
     {
       "id": "zeropolis",
@@ -221,8 +221,8 @@
       "id": "freerideattitude",
       "shop": "Freeride Attitude",
       "status": "ok",
-      "scanned": 115,
-      "imported": 109
+      "scanned": 114,
+      "imported": 108
     },
     {
       "id": "outside",
@@ -257,7 +257,7 @@
       "shop": "A La Bonne Planchette",
       "status": "stale",
       "imported": 71,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "503 Service Unavailable · https://alabonneplanchette.fr/10000028-planches"
     },
     {
@@ -265,7 +265,7 @@
       "shop": "Independent Skateshop",
       "status": "stale",
       "imported": 5,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "403 Forbidden · https://www.independent-skateshop.com/fr/roulements-skate/?q=Marque-Bronson&ajax=1&page=1&resultsPerPage=100"
     },
     {
@@ -278,9 +278,10 @@
     {
       "id": "lechoppe",
       "shop": "L'Échoppe Skateshop",
-      "status": "ok",
-      "scanned": 156,
-      "imported": 155
+      "status": "stale",
+      "imported": 155,
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
+      "message": "fetch failed"
     },
     {
       "id": "hawaiisurf",
@@ -308,7 +309,7 @@
       "shop": "Breizh Rider",
       "status": "stale",
       "imported": 32,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "403 Forbidden · https://www.breizh-rider.fr/fr/70-roues-de-skate"
     },
     {
@@ -337,7 +338,7 @@
       "shop": "Relax Skate",
       "status": "stale",
       "imported": 20,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "Aucun produit disponible dans le flux"
     },
     {
@@ -345,7 +346,7 @@
       "shop": "Slider Corner",
       "status": "stale",
       "imported": 2,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "403 Forbidden · https://slidercorner.com/73-roulements?ajax=1&page=1&resultsPerPage=100"
     },
     {
@@ -353,14 +354,14 @@
       "shop": "Massilia Surf Shop",
       "status": "ok",
       "scanned": 7,
-      "imported": 2
+      "imported": 5
     },
     {
       "id": "neway",
       "shop": "Neway Nantes",
       "status": "stale",
       "imported": 23,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "403 Forbidden · https://www.neway-nantes.fr/plateaux-81?ajax=1&page=1&resultsPerPage=100"
     },
     {
@@ -387,16 +388,17 @@
     {
       "id": "phalanger",
       "shop": "Phalanger",
-      "status": "ok",
-      "scanned": 3,
-      "imported": 3
+      "status": "stale",
+      "imported": 3,
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
+      "message": "Aucun produit disponible dans le flux"
     },
     {
       "id": "insidshop",
       "shop": "INSIDSHOP",
       "status": "ok",
       "scanned": 32,
-      "imported": 24
+      "imported": 30
     },
     {
       "id": "woodstreet",
@@ -417,7 +419,7 @@
       "shop": "Krakatoa",
       "status": "stale",
       "imported": 1,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "Aucun produit disponible dans le flux"
     },
     {
@@ -431,8 +433,8 @@
       "id": "nomadeshop",
       "shop": "Nomadeshop",
       "status": "ok",
-      "scanned": 106,
-      "imported": 103
+      "scanned": 105,
+      "imported": 102
     },
     {
       "id": "shapers-club",
@@ -453,15 +455,16 @@
       "shop": "IndependentStreet",
       "status": "stale",
       "imported": 12,
-      "retainedFrom": "2026-12-17T20:59:32.811Z",
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
       "message": "404 Not Found · https://independentstreet.fr/17-planches-de-skateboard"
     },
     {
       "id": "abcskate",
       "shop": "ABC Skate",
-      "status": "ok",
-      "scanned": 20,
-      "imported": 19
+      "status": "stale",
+      "imported": 19,
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
+      "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "id": "douvitch",
@@ -480,9 +483,10 @@
     {
       "id": "tyride",
       "shop": "Ty’Ride",
-      "status": "ok",
-      "scanned": 13,
-      "imported": 13
+      "status": "stale",
+      "imported": 13,
+      "retainedFrom": "2026-12-18T10:58:51.857Z",
+      "message": "fetch failed"
     },
     {
       "id": "boulbag",
@@ -502,15 +506,15 @@
       "id": "saintbrook",
       "shop": "Saint-Brook",
       "status": "ok",
-      "scanned": 489,
+      "scanned": 493,
       "imported": 90
     },
     {
       "id": "pisolo",
       "shop": "Pisolo Pro Shop",
       "status": "ok",
-      "scanned": 6,
-      "imported": 6
+      "scanned": 5,
+      "imported": 5
     },
     {
       "id": "hotmer",
@@ -523,8 +527,8 @@
       "id": "conceptboardshop",
       "shop": "Concept Board Shop",
       "status": "ok",
-      "scanned": 144,
-      "imported": 145
+      "scanned": 146,
+      "imported": 147
     },
     {
       "id": "grindclubcore",
