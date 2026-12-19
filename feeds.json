@@ -809,5 +809,15 @@
       "TRUCKS": "trucks",
       "BEARINGS": "vis-roulements"
     }
+  },
+  {
+    "id": "caroule",
+    "shop": "Ça Roule Skateshop",
+    "kind": "shopify",
+    "baseUrl": "https://caroule-skateshop.com",
+    "collections": {
+      "DECK": "decks",
+      "BEARINGS": "bearings"
+    }
   }
 ]
