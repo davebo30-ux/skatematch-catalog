@@ -819,5 +819,15 @@
       "DECK": "decks",
       "BEARINGS": "bearings"
     }
+  },
+  {
+    "id": "skatedeck",
+    "shop": "Skatedeck",
+    "kind": "html",
+    "baseUrl": "https://skate-deck.com",
+    "maxPages": 1,
+    "categories": {
+      "BEARINGS": "/17-roulements"
+    }
   }
 ]
