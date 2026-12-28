@@ -829,5 +829,17 @@
     "categories": {
       "BEARINGS": "/17-roulements"
     }
+  },
+  {
+    "id": "newayroyan",
+    "shop": "Neway Royan",
+    "kind": "prestashop",
+    "baseUrl": "https://www.neway-royan.com",
+    "maxPages": 1,
+    "categories": {
+      "DECK": "/162-plateau",
+      "TRUCKS": "/163-trucks-skate",
+      "BEARINGS": "/165-roulements-skate"
+    }
   }
 ]
