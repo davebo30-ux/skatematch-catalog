@@ -841,5 +841,14 @@
       "TRUCKS": "/163-trucks-skate",
       "BEARINGS": "/165-roulements-skate"
     }
+  },
+  {
+    "id": "rekiem",
+    "shop": "Rekiem Skateboards",
+    "kind": "woocommerce",
+    "baseUrl": "https://www.rekiem-skateboards.com",
+    "categories": {
+      "DECK": 321
+    }
   }
 ]
